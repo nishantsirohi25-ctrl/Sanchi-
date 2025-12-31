@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year Sanchi 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.scene {
+  width: 340px;
+  height: 440px;
+  perspective: 1300px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 1.6s ease;
+}
+
+.card.open {
+  transform: rotateY(-180deg);
+}
+
+.page {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  backface-visibility: hidden;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/* COVER PAGE */
+.front {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  font-size: 26px;
+}
+
+/* INSIDE PAGE */
+.inside {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  transform: rotateY(180deg);
+  font-size: 18px;
+}
+
+button {
+  margin-top: 22px;
+  padding: 10px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  background: #ffd700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffb703;
+}
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+  <div class="card" id="card">
+
+    <!-- PAGE 1 -->
+    <div class="page front">
+      <div>
+        🌸✨🎆<br><br>
+        <b>Happy New Year</b><br>
+        <b>Sanchi</b><br><br>
+        A fresh start is waiting 💫<br><br>
+        <button onclick="openCard()">Open Card 💌</button>
+      </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="page inside">
+      <div>
+        💖🌟<br><br>
+        This year was tough,<br>
+        but so are you.<br><br>
+        May this new year bring<br>
+        better health, brighter days,<br>
+        and more reasons to smile 😊<br><br>
+
+        And yes… less medicines,<br>
+        more fun 😄<br>
+        less pain,<br>
+        more ice-cream 🍦😉<br><br>
+
+        Stay strong, stay smiling,<br>
+        and keep being you 🌷<br><br>
+        <b>— With lots of good wishes</b>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function openCard() {
+  document.getElementById("card").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
